@@ -25,6 +25,22 @@ st.markdown("""
         font-family: 'Poppins', sans-serif;
     }
     
+    /* Hide Deploy Button */
+    .stAppDeployButton {
+        display: none;
+    }
+    
+    /* Reduce top whitespace */
+    .block-container {
+        padding-top: 1rem !important; 
+        padding-bottom: 1rem !important;
+    }
+    
+    /* Hide Header */
+    header {
+        visibility: hidden;
+    }
+    
     .main {
         background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
     }
@@ -96,7 +112,7 @@ tfidf, clf, reg = load_models()
 # Sidebar
 with st.sidebar:
     st.image("https://img.icons8.com/clouds/100/000000/code.png", width=120)
-    st.title("AutoJudge AI")
+    st.title("AutoJudge")
     st.markdown("---")
     st.markdown("### 🧠 Intelligent Analysis")
     st.info("Uses **ExtraTrees Ensemble** learning to extract patterns from problem descriptions.")
@@ -108,7 +124,7 @@ with st.sidebar:
     3. **Click** Predict to see the magic!
     """)
     st.markdown("---")
-    st.caption("v2.0 | Advanced Agentic Coding")
+   
 
 # Helper function to navigate
 def set_step(step):
