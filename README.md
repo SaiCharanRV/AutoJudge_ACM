@@ -113,8 +113,8 @@ The trained model files (`classifier.pkl` and `regressor.pkl`) are excluded from
 
 **You must download them and place them in `data/processed/`.**
 
-🔗 **[Link will be added soon.]**
-*(This link contains: `classifier.pkl`, `regressor.pkl`, and the Demo Video)*
+🔗 **https://drive.google.com/drive/folders/1aKMmlSesg_Yh54r5UHZbDbZzAMhuO6h3?usp=sharing**
+*(This link contains: `classifier.pkl`, `regressor.pkl`)*
 
 **Alternative:** You can also regenerate the models locally by running:
 ```bash
@@ -128,6 +128,12 @@ streamlit run app.py
 
 ---
 
+## 📄 Project Report
+A detailed project report explaining the problem statement, methodology, experimental results, and conclusion is available here:
+🔗 **https://drive.google.com/file/d/1zq5zRxsfS-7JR5WhaIx7RtrI4W-oU6Z6/view?usp=sharing**
+
+---
+
 ## 🎥 Demo Video
 [Link will be added soon.]
 
@@ -137,5 +143,5 @@ streamlit run app.py
 
 ## My Details
  **Rachamadugu Venkata Sai Charan**,
-   B.Tech Electronics and Communiccation Engineering,
+   B.Tech Electronics and Communication Engineering,
    IIT Roorkee
