@@ -135,7 +135,7 @@ A detailed project report explaining the problem statement, methodology, experim
 ---
 
 ## 🎥 Demo Video
-[Link will be added soon.]
+ 🔗 **https://drive.google.com/file/d/1b-YlqbGVfCNur9vAWR4B0HebEl2Glxor/view?usp=sharing**
 
 ---
 
